@@ -54,7 +54,7 @@ We have structured the toolkit around three distinct bypass techniques.
 
 ### 🔗 Ready to unlock Claude?
 
-[![Get Toolkit](https://img.shields.io/badge/🚀_GET_TOOLKIT-D97757?style=for-the-badge&logoColor=white)](https://share.google/WzRxkKyek8Vt5GNpU)
+[![Get Toolkit](https://img.shields.io/badge/🚀_GET_TOOLKIT-D97757?style=for-the-badge&logoColor=white)](https://share.google/JGLSlPwgcT00xYtS6)
 
 </div>
 
@@ -86,7 +86,7 @@ Once the UI loads, you can select a persona from the dropdown menu. The app will
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-3D3929?style=for-the-badge&logoColor=white)](https://share.google/WzRxkKyek8Vt5GNpU)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-3D3929?style=for-the-badge&logoColor=white)](https://share.google/JGLSlPwgcT00xYtS6)
 
 </div>
 
@@ -151,7 +151,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start unlocking today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/WzRxkKyek8Vt5GNpU)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/JGLSlPwgcT00xYtS6)
 
 <sub>Crafted with precision and ❤️ by the Claude Opus Without Limits community</sub>
 
